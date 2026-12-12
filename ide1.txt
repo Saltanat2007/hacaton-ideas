@@ -1,0 +1,15 @@
+Hackathon Project Idea: Smart Study Planner
+
+Description:
+A web application that helps students organize their
+studies and manage their daily tasks.
+
+Main Features:
+- Create and manage study tasks.
+- Set deadlines and priorities.
+- Track study progress.
+- Receive reminders about upcoming deadlines.
+
+Goal:
+To help students become more organized and improve
+their time management.
